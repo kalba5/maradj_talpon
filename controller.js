@@ -1,5 +1,6 @@
 const QUESTION_TIME = 20;
-const STORAGE_KEY = 'maradj_talpon_state_v1';
+const QUESTIONS_PER_DUEL = 3;
+const STORAGE_KEY = 'maradj_talpon_state_v2';
 
 const state = {
   isIdle: true,
@@ -14,13 +15,14 @@ const state = {
 
   // Aktív párbaj állapota
   duelActive: false,
-  category: 'kiscserkesz',
+  isBonusMode: false,
+  category: 'kiscserkesz', // 'kiscserkesz' | 'cserkesz' | 'kosza'
   activeSide: 1,
   p1: { teamId: 1, name: '1. Csapat', score: 0, asked: 0, history: [] },
   p2: { teamId: 2, name: '2. Csapat', score: 0, asked: 0, history: [] },
 
   // Aktuális kérdés állapota
-  currentQuestion: { text: 'Készen álltok?', answer: '', hints: '' },
+  currentQuestion: { text: 'Készen álltok?', answer: '', hints: '', bonus: false },
   hintIndices: [],
   isTimeUp: false,
   isEvaluated: false,
@@ -127,6 +129,7 @@ function startDuel() {
 
   state.category = document.getElementById('selectCategory').value;
   state.duelActive = true;
+  state.isBonusMode = false;
   state.isIdle = false;
   state.activeSide = 1;
   state.p1 = { teamId: team1.id, name: team1.name, score: 0, asked: 0, history: [] };
@@ -150,12 +153,13 @@ function nextTurn(isFirstQuestion = false) {
     state.activeSide = state.activeSide === 1 ? 2 : 1;
   }
 
-  const question = pickNextQuestion(state.category);
+  const question = pickNextQuestion(state.category, false);
   if (!question) {
-    alert('Nincs több kérdés ebben a kategóriában!');
+    alert('Nincs több normál kérdés ebben a kategóriában!');
     return;
   }
 
+  state.isBonusMode = false;
   state.currentQuestion = question;
   state.hintIndices = computeHintIndices(question.answer, question.hints);
   state.isTimeUp = false;
@@ -167,10 +171,61 @@ function nextTurn(isFirstQuestion = false) {
   syncAll();
 }
 
-function pickNextQuestion(category) {
+function startBonusQuestion() {
+  stopTimer();
+  const question = pickNextQuestion(state.category, true);
+  if (!question) {
+    alert('Nincs több bónuszkérdés ebben a kategóriában!');
+    return;
+  }
+
+  state.isBonusMode = true;
+  state.currentQuestion = question;
+  state.hintIndices = computeHintIndices(question.answer, question.hints);
+  state.isTimeUp = false;
+  state.isEvaluated = false;
+  state.timeLeft = 0;
+
+  const endBanner = document.getElementById('duelEndBanner');
+  endBanner.style.display = 'flex';
+  document.getElementById('duelEndText').textContent = 'Bónuszkérdés! Ki kiabálta be gyorsabban a helyes választ?';
+  document.getElementById('btnStartBonus').style.display = 'none';
+  document.getElementById('btnAwardWinner').style.display = 'none';
+
+  const winP1 = document.getElementById('btnBonusWinP1');
+  const winP2 = document.getElementById('btnBonusWinP2');
+  winP1.style.display = 'inline-block';
+  winP2.style.display = 'inline-block';
+  winP1.textContent = `${state.p1.name} nyerte`;
+  winP2.textContent = `${state.p2.name} nyerte`;
+
+  syncAll();
+}
+
+function resolveBonusWinner(winningSide) {
+  state.isEvaluated = true;
+  if (typeof SoundFX !== 'undefined') SoundFX.correct();
+
+  const teamId = winningSide === 1 ? state.p1.teamId : state.p2.teamId;
+  const team = state.teams.find(t => t.id === teamId);
+  if (team) team.score++;
+
+  state.duelActive = false;
+  state.isBonusMode = false;
+  state.isIdle = false;
+  document.getElementById('duelEndBanner').style.display = 'none';
+  renderTeamsUI();
+  syncAll();
+}
+
+function pickNextQuestion(category, isBonus) {
   const available = state.questions
     .map((q, idx) => ({ q, idx }))
-    .filter(item => item.q.category === category && !state.usedQuestionIds.has(item.idx));
+    .filter(item => {
+      const matchCat = item.q.category === category;
+      const matchBonus = Boolean(item.q.bonus) === isBonus;
+      return matchCat && matchBonus && !state.usedQuestionIds.has(item.idx);
+    });
 
   if (available.length === 0) return null;
 
@@ -180,7 +235,6 @@ function pickNextQuestion(category) {
   return chosen.q;
 }
 
-// Ha van maszk (pl. "_ra_y"), aszerint fedi fel; ha nincs, akkor a betűk 75%-át takarja ki (25%-át mutatja)
 function computeHintIndices(answer, hintPattern) {
   const indices = [];
   const cleanHint = (hintPattern || '').trim();
@@ -194,7 +248,6 @@ function computeHintIndices(answer, hintPattern) {
     return indices;
   }
 
-  // Automatikus 75%-os kitakarás (25% látható karakter véletlenszerűen)
   const valid = [];
   for (let i = 0; i < answer.length; i++) {
     if (answer[i] !== ' ' && !/[-–.,!?]/.test(answer[i])) {
@@ -205,70 +258,6 @@ function computeHintIndices(answer, hintPattern) {
   const visibleCount = Math.max(1, Math.round(valid.length * 0.25));
   const shuffled = [...valid].sort(() => Math.random() - 0.5);
   return shuffled.slice(0, visibleCount).sort((a, b) => a - b);
-}
-
-// --- CSV ÉRTELMEZŐ (EXCEL EXPORT KOMPATIBILIS) ---
-function parseCSV(text) {
-  const cleanText = text.replace(/^\uFEFF/, '').trim();
-  const lines = cleanText.split(/\r?\n/).filter(l => l.trim().length > 0);
-  if (lines.length === 0) return [];
-
-  // Elválasztó automatikus felismerése (; vagy ,)
-  const delimiter = lines[0].includes(';') ? ';' : ',';
-  const parsedQuestions = [];
-
-  lines.forEach((line, rowIdx) => {
-    const cols = splitCSVLine(line, delimiter);
-    if (cols.length < 3) return;
-
-    const rawCat = cols[0].trim().toLowerCase();
-    // Fejléc sor átugrása
-    if (rowIdx === 0 && (rawCat.includes('kateg') || rawCat === 'category')) return;
-
-    const category = (rawCat.includes('kiscs') || rawCat === 'kék' || rawCat === 'kek')
-      ? 'kiscserkesz'
-      : 'cserkesz';
-
-    const questionText = cols[1].trim();
-    const answerText = cols[2].trim();
-    const hintPattern = cols[3] ? cols[3].trim() : '';
-
-    if (questionText && answerText) {
-      parsedQuestions.push({
-        category,
-        text: questionText,
-        answer: answerText,
-        hints: hintPattern
-      });
-    }
-  });
-
-  return parsedQuestions;
-}
-
-function splitCSVLine(line, delimiter) {
-  const result = [];
-  let current = '';
-  let inQuotes = false;
-
-  for (let i = 0; i < line.length; i++) {
-    const char = line[i];
-    if (char === '"') {
-      if (inQuotes && line[i + 1] === '"') {
-        current += '"';
-        i++;
-      } else {
-        inQuotes = !inQuotes;
-      }
-    } else if (char === delimiter && !inQuotes) {
-      result.push(current);
-      current = '';
-    } else {
-      current += char;
-    }
-  }
-  result.push(current);
-  return result;
 }
 
 // --- IDŐZÍTŐ ---
@@ -295,7 +284,7 @@ function stopTimer() {
 }
 
 function handleTimeout() {
-  if (!state.duelActive || state.isTimeUp || state.isEvaluated) return;
+  if (!state.duelActive || state.isTimeUp || state.isEvaluated || state.isBonusMode) return;
 
   stopTimer();
   state.timeLeft = 0;
@@ -303,7 +292,7 @@ function handleTimeout() {
 
   const activeObj = state.activeSide === 1 ? state.p1 : state.p2;
   activeObj.asked++;
-  //todo: activeObj.history.push(false); // Idő lejárt, nem értékelt válasz
+  activeObj.history.push(false);
 
   if (typeof SoundFX !== 'undefined') SoundFX.wrong();
   syncAll();
@@ -311,7 +300,7 @@ function handleTimeout() {
 
 // --- VÁLASZ KIÉRTÉKELÉSE ---
 function evaluateAnswer(isCorrect) {
-  if (!state.duelActive || state.isEvaluated || state.isTimeUp) return;
+  if (!state.duelActive || state.isEvaluated || state.isTimeUp || state.isBonusMode) return;
 
   stopTimer();
   state.isEvaluated = true;
@@ -332,29 +321,35 @@ function evaluateAnswer(isCorrect) {
 }
 
 function checkDuelCompletion() {
-  const bothFinishedBase = state.p1.asked >= 5 && state.p2.asked >= 5;
-  const equalRounds = state.p1.asked === state.p2.asked;
+  const bothFinishedBase = state.p1.asked >= QUESTIONS_PER_DUEL && state.p2.asked >= QUESTIONS_PER_DUEL;
 
-  if (bothFinishedBase && equalRounds) {
+  if (bothFinishedBase) {
     const endBanner = document.getElementById('duelEndBanner');
     const endText = document.getElementById('duelEndText');
-    const suddenDeathBtn = document.getElementById('btnStartSuddenDeath');
+    const bonusBtn = document.getElementById('btnStartBonus');
     const awardBtn = document.getElementById('btnAwardWinner');
+    const winP1 = document.getElementById('btnBonusWinP1');
+    const winP2 = document.getElementById('btnBonusWinP2');
 
     endBanner.style.display = 'flex';
+    winP1.style.display = 'none';
+    winP2.style.display = 'none';
 
     if (state.p1.score > state.p2.score) {
       endText.textContent = `Párbaj vége! Győztes: ${state.p1.name} (${state.p1.score}–${state.p2.score})`;
+      awardBtn.style.display = 'inline-block';
       awardBtn.textContent = `+1 pont: ${state.p1.name}`;
-      suddenDeathBtn.style.display = 'none';
+      bonusBtn.style.display = 'none';
     } else if (state.p2.score > state.p1.score) {
       endText.textContent = `Párbaj vége! Győztes: ${state.p2.name} (${state.p1.score}–${state.p2.score})`;
+      awardBtn.style.display = 'inline-block';
       awardBtn.textContent = `+1 pont: ${state.p2.name}`;
-      suddenDeathBtn.style.display = 'none';
+      bonusBtn.style.display = 'none';
     } else {
-      endText.textContent = `Döntetlen állás (${state.p1.score}–${state.p2.score})!`;
-      awardBtn.textContent = 'Mindkét csapat kap +1 pontot';
-      suddenDeathBtn.style.display = 'inline-block';
+      endText.textContent = `Döntetlen (${state.p1.score}–${state.p2.score})! Következik a bónuszkérdés.`;
+      awardBtn.style.display = 'inline-block';
+      awardBtn.textContent = 'Mindkettőnek +1 pont (bónusz nélkül)';
+      bonusBtn.style.display = 'inline-block';
     }
   }
 }
@@ -374,6 +369,7 @@ function finishDuelAndAward() {
   }
 
   state.duelActive = false;
+  state.isBonusMode = false;
   state.isIdle = true;
   document.getElementById('duelEndBanner').style.display = 'none';
   renderTeamsUI();
@@ -382,9 +378,9 @@ function finishDuelAndAward() {
 
 // --- FELÜLET ÉS KIVETÍTŐ SZINKRON ---
 function syncAll() {
-  const canEvaluate = state.duelActive && !state.isEvaluated && !state.isTimeUp;
+  const canEvaluate = state.duelActive && !state.isBonusMode && !state.isEvaluated && !state.isTimeUp;
   const isEndBannerVisible = document.getElementById('duelEndBanner').style.display === 'flex';
-  const canNext = state.duelActive && (state.isEvaluated || state.isTimeUp) && !isEndBannerVisible;
+  const canNext = state.duelActive && !state.isBonusMode && (state.isEvaluated || state.isTimeUp) && !isEndBannerVisible;
 
   document.getElementById('btnCorrect').disabled = !canEvaluate;
   document.getElementById('btnWrong').disabled = !canEvaluate;
@@ -396,18 +392,26 @@ function syncAll() {
     : 'Tovább (következő kérdés)';
 
   const badge = document.getElementById('duelPhaseBadge');
-  badge.className = 'tag ' + (state.category === 'cserkesz' ? 'tag-cserkesz' : 'tag-kiscserkesz');
-  badge.textContent = state.category === 'cserkesz' ? 'Cserkész (Zöld)' : 'Kiscserkész (Kék)';
+  const tagInfo = {
+    kiscserkesz: { cls: 'tag-kiscserkesz', text: 'Kiscserkész (Kék)' },
+    cserkesz: { cls: 'tag-cserkesz', text: 'Cserkész (Zöld)' },
+    kosza: { cls: 'tag-kosza', text: 'Kósza (Világoskék)' }
+  }[state.category] || { cls: 'tag-kiscserkesz', text: 'Kiscserkész (Kék)' };
+
+  badge.className = 'tag ' + tagInfo.cls;
+  badge.textContent = state.isBonusMode ? `${tagInfo.text} – BÓNUSZ` : tagInfo.text;
 
   document.getElementById('duelP1Label').textContent = state.p1.name;
-  document.getElementById('duelP1Label').classList.toggle('active', state.duelActive && state.activeSide === 1);
-  document.getElementById('duelP1Sub').textContent = `${state.p1.asked} / 5 kérdés • ${state.p1.score} pont`;
+  document.getElementById('duelP1Label').classList.toggle('active', state.duelActive && (state.isBonusMode || state.activeSide === 1));
+  document.getElementById('duelP1Sub').textContent = `${state.p1.asked} / ${QUESTIONS_PER_DUEL} kérdés • ${state.p1.score} pont`;
 
   document.getElementById('duelP2Label').textContent = state.p2.name;
-  document.getElementById('duelP2Label').classList.toggle('active', state.duelActive && state.activeSide === 2);
-  document.getElementById('duelP2Sub').textContent = `${state.p2.asked} / 5 kérdés • ${state.p2.score} pont`;
+  document.getElementById('duelP2Label').classList.toggle('active', state.duelActive && (state.isBonusMode || state.activeSide === 2));
+  document.getElementById('duelP2Sub').textContent = `${state.p2.asked} / ${QUESTIONS_PER_DUEL} kérdés • ${state.p2.score} pont`;
 
-  document.getElementById('hostTimer').textContent = state.isTimeUp && !state.isEvaluated ? 'LEJÁRT' : state.timeLeft;
+  document.getElementById('hostTimer').textContent = state.isBonusMode
+    ? 'BÓNUSZ'
+    : (state.isTimeUp && !state.isEvaluated ? 'LEJÁRT' : state.timeLeft);
   document.getElementById('hostQuestionText').textContent = state.currentQuestion.text;
   document.getElementById('hostSecretAnswer').textContent = state.currentQuestion.answer || '---';
 
@@ -420,6 +424,8 @@ function syncAll() {
     projectorWin.postMessage({
       type: 'SYNC_STATE',
       isIdle: state.isIdle,
+      isBonusMode: state.isBonusMode,
+      questionsPerDuel: QUESTIONS_PER_DUEL,
       teams: state.teams,
       category: state.category,
       activeSide: state.activeSide,
@@ -473,15 +479,14 @@ function updateBankStats() {
   if (!el) return;
 
   if (state.questions.length === 0) {
-    el.textContent = '0 kérdés betöltve. Tölts be egy CSV fájlt!';
+    el.textContent = '0 kérdés betöltve. Tölts be egy JSON/CSV fájlt!';
     el.style.color = '#d62828';
     return;
   }
 
   el.style.color = 'var(--text-secondary)';
-  const kiscsTotal = state.questions.filter(q => q.category === 'kiscserkesz').length;
-  const csTotal = state.questions.filter(q => q.category === 'cserkesz').length;
-  el.textContent = `Kiscserkész: ${kiscsTotal} db • Cserkész: ${csTotal} db (Felhasználva: ${state.usedQuestionIds.size})`;
+  const count = (cat, isBonus) => state.questions.filter(q => q.category === cat && Boolean(q.bonus) === isBonus).length;
+  el.textContent = `Kiscserkész: ${count('kiscserkesz', false)} (+${count('kiscserkesz', true)}) • Cserkész: ${count('cserkesz', false)} (+${count('cserkesz', true)}) • Kósza: ${count('kosza', false)} (+${count('kosza', true)})`;
 }
 
 // --- ESEMÉNYKEZELŐK ---
@@ -524,24 +529,36 @@ function bindEvents() {
 
   document.getElementById('btnSkipQuestion').addEventListener('click', () => {
     if (!state.duelActive) return;
-    const q = pickNextQuestion(state.category);
+    const q = pickNextQuestion(state.category, state.isBonusMode);
     if (q) {
       state.currentQuestion = q;
       state.hintIndices = computeHintIndices(q.answer, q.hints);
       state.isTimeUp = false;
       state.isEvaluated = false;
-      state.timeLeft = QUESTION_TIME;
-      startTimer();
+      if (!state.isBonusMode) {
+        state.timeLeft = QUESTION_TIME;
+        startTimer();
+      }
       syncAll();
     }
   });
 
+  document.getElementById('btnStartBonus').addEventListener('click', startBonusQuestion);
+  document.getElementById('btnBonusWinP1').addEventListener('click', () => resolveBonusWinner(1));
+  document.getElementById('btnBonusWinP2').addEventListener('click', () => resolveBonusWinner(2));
   document.getElementById('btnAwardWinner').addEventListener('click', finishDuelAndAward);
-  document.getElementById('btnStartSuddenDeath').addEventListener('click', () => nextTurn(false));
 
   document.getElementById('btnResetUsed').addEventListener('click', () => {
     state.usedQuestionIds.clear();
     updateBankStats();
+    saveState();
+  });
+
+  document.getElementById('btnResetAll').addEventListener('click', () => {
+    if (!confirm('Biztosan törlöd az összes csapatpontot, a felhasznált kérdéseket és a mentett állást?')) return;
+    stopTimer();
+    localStorage.removeItem(STORAGE_KEY);
+    location.reload();
   });
 
   document.getElementById('fileInput').addEventListener('change', (e) => {
@@ -549,33 +566,28 @@ function bindEvents() {
     if (!file) return;
     const reader = new FileReader();
     reader.onload = (ev) => {
-      const content = ev.target.result;
-      if (file.name.toLowerCase().endsWith('.csv')) {
-        const parsed = parseCSV(content);
-        if (parsed.length > 0) {
+      try {
+        const parsed = JSON.parse(ev.target.result);
+        if (Array.isArray(parsed) && parsed.length > 0) {
           state.questions = parsed;
           state.usedQuestionIds.clear();
           updateBankStats();
-          alert(`Sikeresen betöltve: ${parsed.length} kérdés a CSV fájlból.`);
-        } else {
-          alert('Nem található érvényes kérdés a CSV fájlban.');
+          saveState();
+          alert(`Sikeresen betöltve: ${parsed.length} kérdés.`);
         }
-      } else {
-        try {
-          const parsed = JSON.parse(content);
-          if (Array.isArray(parsed) && parsed.length > 0) {
-            state.questions = parsed;
-            state.usedQuestionIds.clear();
-            updateBankStats();
-            alert(`Sikeresen betöltve: ${parsed.length} kérdés.`);
-          }
-        } catch (err) {
-          alert('Hibás JSON formátum.');
-        }
+      } catch (err) {
+        alert('Hibás JSON formátum.');
       }
       e.target.value = '';
     };
     reader.readAsText(file, 'UTF-8');
+  });
+
+  window.addEventListener('beforeunload', (e) => {
+    if (state.duelActive) {
+      e.preventDefault();
+      e.returnValue = '';
+    }
   });
 
   document.addEventListener('keydown', (e) => {
@@ -587,39 +599,30 @@ function bindEvents() {
     } else if (e.code === 'Backspace' && !document.getElementById('btnWrong').disabled) {
       e.preventDefault();
       evaluateAnswer(false);
-    } else if (e.code === 'Space' && !document.getElementById('btnNextTurn').disabled) {
-      e.preventDefault();
-      nextTurn(false);
-    }
-  });
-
-  // Teljes játék törlése (mentés alaphelyzetbe állítása)
-  document.getElementById('btnResetAll').addEventListener('click', () => {
-    if (!confirm('Biztosan törlöd az összes csapatpontot, a felhasznált kérdéseket és a mentett állást?')) return;
-    stopTimer();
-    localStorage.removeItem(STORAGE_KEY);
-    location.reload();
-  });
-
-  // Véletlen bezárás elleni figyelmeztetés aktív párbaj közben
-  window.addEventListener('beforeunload', (e) => {
-    if (state.duelActive) {
-      e.preventDefault();
-      e.returnValue = '';
+    } else if (e.code === 'Space') {
+      const bonusBtn = document.getElementById('btnStartBonus');
+      const nextBtn = document.getElementById('btnNextTurn');
+      if (bonusBtn && bonusBtn.style.display !== 'none' && document.getElementById('duelEndBanner').style.display === 'flex') {
+        e.preventDefault();
+        startBonusQuestion();
+      } else if (nextBtn && !nextBtn.disabled) {
+        e.preventDefault();
+        nextTurn(false);
+      }
     }
   });
 }
 
-
-// --- AUTOMATIKUS MENTÉS ÉS BETÖLTÉS (localStorage) ---
+// --- MENTÉS ÉS BETÖLTÉS ---
 function saveState() {
   try {
     const dataToSave = {
       isIdle: state.isIdle,
       teams: state.teams,
       questions: state.questions,
-      usedQuestionIds: Array.from(state.usedQuestionIds), // A Set-et tömbbé alakítjuk
+      usedQuestionIds: Array.from(state.usedQuestionIds),
       duelActive: state.duelActive,
+      isBonusMode: state.isBonusMode,
       category: state.category,
       activeSide: state.activeSide,
       p1: state.p1,
@@ -648,6 +651,7 @@ function loadState() {
 
     state.isIdle = saved.isIdle ?? true;
     state.duelActive = saved.duelActive ?? false;
+    state.isBonusMode = saved.isBonusMode ?? false;
     state.category = saved.category || 'kiscserkesz';
     state.activeSide = saved.activeSide || 1;
     if (saved.p1) state.p1 = saved.p1;
@@ -658,7 +662,6 @@ function loadState() {
     state.isEvaluated = saved.isEvaluated ?? false;
     state.timeLeft = typeof saved.timeLeft === 'number' ? saved.timeLeft : QUESTION_TIME;
 
-    // A kategória lenyílót is állítsuk vissza
     const catSelect = document.getElementById('selectCategory');
     if (catSelect) catSelect.value = state.category;
   } catch (err) {

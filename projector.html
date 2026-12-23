@@ -42,8 +42,13 @@
       if (!data || data.type !== 'SYNC_STATE') return;
 
       // Háttérszín váltás kategória alapján
-      document.body.classList.remove('theme-kiscserkesz', 'theme-cserkesz');
-      document.body.classList.add(data.category === 'cserkesz' ? 'theme-cserkesz' : 'theme-kiscserkesz');
+      document.body.classList.remove('theme-kiscserkesz', 'theme-cserkesz', 'theme-kosza');
+      const themeMap = {
+        kiscserkesz: 'theme-kiscserkesz',
+        cserkesz: 'theme-cserkesz',
+        kosza: 'theme-kosza'
+      };
+      document.body.classList.add(themeMap[data.category] || 'theme-kiscserkesz');
 
       // Várakozó képernyő vs. Párbaj
       document.getElementById('projGameArea').style.display = data.isIdle ? 'none' : 'flex';
@@ -54,52 +59,46 @@
         document.getElementById('projStandingsText').textContent = standings;
       }
 
-      // Csapatnevek és aktív fél
+      // Csapatnevek és aktív fél (bónuszkérdésnél mindkét kártya aktív)
       document.getElementById('projP1Name').textContent = data.p1.name;
       document.getElementById('projP2Name').textContent = data.p2.name;
-      document.getElementById('projP1Card').classList.toggle('active', data.activeSide === 1);
-      document.getElementById('projP2Card').classList.toggle('active', data.activeSide === 2);
+      document.getElementById('projP1Card').classList.toggle('active', data.isBonusMode || data.activeSide === 1);
+      document.getElementById('projP2Card').classList.toggle('active', data.isBonusMode || data.activeSide === 2);
 
-      // Pontok
-      /*todo: 
-      const totalDots = Math.max(5, data.p1.asked, data.p2.asked);
-      renderDots('projP1Dots', data.p1.score, totalDots);
-      renderDots('projP2Dots', data.p2.score, totalDots);*/
-
-      // Pontok (zöld = jó, piros = rossz)
-      const totalDots = Math.max(5, data.p1.asked, data.p2.asked);
+      // Pontok (3-3 karika)
+      const totalDots = data.questionsPerDuel || 3;
       renderDots('projP1Dots', data.p1.history || [], totalDots);
       renderDots('projP2Dots', data.p2.history || [], totalDots);
 
       // Időzítő
       const timerEl = document.getElementById('projTimer');
-      timerEl.textContent = data.timeLeft;
-      timerEl.classList.toggle('danger', data.timeLeft <= 5 && data.timeLeft > 0);
+      if (data.isBonusMode) {
+        timerEl.textContent = '!';
+        timerEl.classList.remove('danger');
+      } else {
+        timerEl.textContent = data.timeLeft;
+        timerEl.classList.toggle('danger', data.timeLeft <= 5 && data.timeLeft > 0);
+      }
 
       // Kérdés és kockák
       document.getElementById('projQuestion').textContent = data.question.text;
       renderBoard('projBoard', data.question.answer, data.hintIndices, data.isFullyRevealed);
 
       // Lábléc
-      document.getElementById('projCategoryLabel').textContent =
-        data.category === 'cserkesz' ? 'Cserkész kategória' : 'Kiscserkész kategória';
+      const catNames = {
+        kiscserkesz: 'Kiscserkész kategória',
+        cserkesz: 'Cserkész kategória',
+        kosza: 'Kósza kategória'
+      };
+      document.getElementById('projCategoryLabel').textContent = catNames[data.category] || 'Kiscserkész kategória';
 
-      const isSuddenDeath = data.p1.asked >= 5 && data.p2.asked >= 5;
-      const currentQNum = (data.activeSide === 1 ? data.p1.asked : data.p2.asked) + (data.isEvaluated ? 0 : 1);
-      document.getElementById('projRoundLabel').textContent = isSuddenDeath
-        ? 'Villámkérdés'
-        : `${Math.min(5, currentQNum)} / 5. kérdés`;
-    });
-
-    /*function renderDots(containerId, score, total) {
-      const el = document.getElementById(containerId);
-      el.innerHTML = '';
-      for (let i = 0; i < total; i++) {
-        const dot = document.createElement('div');
-        dot.className = 'dot' + (i < score ? ' won' : '');
-        el.appendChild(dot);
+      if (data.isBonusMode) {
+        document.getElementById('projRoundLabel').textContent = 'BÓNUSZKÉRDÉS (DÖNTETLEN)';
+      } else {
+        const currentQNum = (data.activeSide === 1 ? data.p1.asked : data.p2.asked) + (data.isEvaluated ? 0 : 1);
+        document.getElementById('projRoundLabel').textContent = `${Math.min(totalDots, currentQNum)} / ${totalDots}. kérdés`;
       }
-    }*/
+    });
 
     function renderDots(containerId, history, total) {
       const el = document.getElementById(containerId);

@@ -68,6 +68,7 @@
             <select id="selectCategory">
               <option value="kiscserkesz">Kiscserkész (Kék)</option>
               <option value="cserkesz">Cserkész (Zöld)</option>
+              <option value="kosza">Kósza (Világoskék)</option>
             </select>
           </div>
 
@@ -85,7 +86,7 @@
         <div class="duel-status-bar">
           <div>
             <div id="duelP1Label" class="duel-player-indicator">1. Csapat</div>
-            <div id="duelP1Sub" style="font-size: 0.85rem; color: var(--text-secondary);">0 / 5 kérdés • 0 pont</div>
+            <div id="duelP1Sub" style="font-size: 0.85rem; color: var(--text-secondary);">0 / 3 kérdés • 0 pont</div>
           </div>
 
           <div style="text-align: center;">
@@ -95,7 +96,7 @@
 
           <div style="text-align: right;">
             <div id="duelP2Label" class="duel-player-indicator">2. Csapat</div>
-            <div id="duelP2Sub" style="font-size: 0.85rem; color: var(--text-secondary);">0 / 5 kérdés • 0 pont</div>
+            <div id="duelP2Sub" style="font-size: 0.85rem; color: var(--text-secondary);">0 / 3 kérdés • 0 pont</div>
           </div>
         </div>
       </div>
@@ -137,14 +138,17 @@
           <button id="btnNextTurn" class="btn-primary btn-large" disabled>Tovább (következő kérdés)</button>
         </div>
 
-        <!-- Párbaj lezárása sáv (csak 5-5 kérdés vagy villámkérdés után jelenik meg) -->
-        <div id="duelEndBanner" style="display: none; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); justify-content: space-between; align-items: center;">
+        <!-- Párbaj lezárása sáv bónuszkérdés -->
+        <div id="duelEndBanner" style="display: none; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--border); justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;">
           <div id="duelEndText" style="font-weight: 700; font-size: 1.05rem;"></div>
-          <div class="row">
+          <div class="row" id="duelEndActions">
+            <button id="btnStartBonus" class="btn-primary">Bónuszkérdés (Space)</button>
+            <button id="btnBonusWinP1" class="btn-success" style="display:none;">1. Csapat nyerte</button>
+            <button id="btnBonusWinP2" class="btn-success" style="display:none;">2. Csapat nyerte</button>
             <button id="btnAwardWinner" class="btn-success">Pont jóváírása és lezárás</button>
-            <button id="btnStartSuddenDeath" class="btn-primary">Villámkérdés folytatása</button>
           </div>
         </div>
+
       </div>
 
     </main>

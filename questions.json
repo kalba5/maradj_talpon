@@ -1,0 +1,1962 @@
+[
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik európai ország formája hasonlít egy csizmára?",
+    "answer": "OLASZORSZÁG",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki volt a magyar cserkészet egyik legfontosabb alapítója és első elnöke?",
+    "answer": "TELEKI PÁL",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik a világ legkisebb, nemzetközileg elismert független állama?",
+    "answer": "VATIKÁN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta az Egri csillagok című regényt?",
+    "answer": "GÁRDONYI GÉZA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik ázsiai ország zászlaja az egyetlen a világon, amely nem négyszögletű?",
+    "answer": "NEPÁL",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik égtáj felé mutat nagyjából a felkelő Nap reggelente?",
+    "answer": "KELET",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik fém folyékony szobahőmérsékleten?",
+    "answer": "HIGANY",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik égitest segít éjszaka az északi irány megtalálásában az északi féltekén?",
+    "answer": "SARKCSILLAG",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen irányba mutat az iránytű sötétebb vagy piros mutatója?",
+    "answer": "ÉSZAK",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mit jelölnek a térképeken az azonos magasságú pontokat összekötő vonalak?",
+    "answer": "SZINTVONAL",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik szigeten tartották a világ legelső cserkésztáborát?",
+    "answer": "BROWNSEA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a víz kémiai képlete betűkkel kimondva?",
+    "answer": "HÁ KETTŐ Ó",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki volt Magyarország első megkoronázott királya?",
+    "answer": "SZENT ISTVÁN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik morzejel áll három rövid, három hosszú és három rövid jelből?",
+    "answer": "SOS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik két dél-amerikai ország osztozik a Föld legmagasabban fekvő hajózható taván, a Titicaca-tavon?",
+    "answer": "PERU ÉS BOLÍVIA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik kémiai elem vegyjele az arany esetében?",
+    "answer": "AU",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Hogy hívják a cserkészek vezetői képzésének legmagasabb nemzetközi fokozatát?",
+    "answer": "GILWELL",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki szerezte a magyar Himnusz zenéjét?",
+    "answer": "ERKEL FERENC",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik magyar város közelében, Gyálaréten található hazánk legmélyebb pontja?",
+    "answer": "SZEGED",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik szoros köti össze a Földközi-tengert az Atlanti-óceánnal?",
+    "answer": "GIBRALTÁRI SZOROS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Melyik országban található a cserkészet nemzetközi központja, Kandersteg?",
+    "answer": "SVÁJC",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik az a pici, sárga közepű, fehér szirmú virág, amiből teát főzünk torok- vagy hasfájásra?",
+    "answer": "KAMILLA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mesehős él egy ananászban a tenger mélyén?",
+    "answer": "SPONGYABOB",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen színű a kiscserkészek nyakkendője Magyarországon?",
+    "answer": "KÉK",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mese főszereplője a piros versenyautó, Villám McQueen?",
+    "answer": "VERDÁK",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik hatalmas fa illatos, sárgásfehér virágából főzünk teát megfázás ellen télen?",
+    "answer": "HÁRSFA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a hóembert a Jégvarázs című mesében?",
+    "answer": "OLAF",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Mi a kiscserkészek jelmondata, amivel köszönnek egymásnak?",
+    "answer": "JÓ MUNKÁT",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik szervünk termeli az epét az emésztéshez?",
+    "answer": "MÁJ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik város mellett tartották a híres magyarországi cserkész világtalálkozót?",
+    "answer": "GÖDÖLLŐ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki a legeredményesebb magyar olimpikon minden időkben?",
+    "answer": "GEREVICH ALADÁR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik folyó a leghosszabb a világon?",
+    "answer": "NÍLUS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi az a fizikai erő, ami a Földön tart minket?",
+    "answer": "GRAVITÁCIÓ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik folyóba ömlik a Maros Szegednél?",
+    "answer": "TISZA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Mi a neve a Föld legkülső, szilárd kőzetburkának?",
+    "answer": "FÖLDKÉREG",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta a János vitéz című elbeszélő költeményt?",
+    "answer": "PETŐFI SÁNDOR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik kontinensen található a Szahara sivatag?",
+    "answer": "AFRIKA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik gáz teszi ki a Föld légkörének legnagyobb részét?",
+    "answer": "NITROGÉN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a cserkészek közötti titkos írásmódokat összefoglaló néven?",
+    "answer": "REJTJELEZÉS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik hangszeren játszott Liszt Ferenc világhírűen?",
+    "answer": "ZONGORA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik csillagkép segítségével találjuk meg éjszaka az északi irányt?",
+    "answer": "KIS MEDVE",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik ókori görög városállam volt híres a szigorú katonai neveléséről?",
+    "answer": "SPÁRTA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Mi a neve a növények zöld színtestjeiben zajló folyamatnak, amivel oxigént termelnek?",
+    "answer": "FOTOSZINTÉZIS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik magyar államférfi alapította a Magyar Tudományos Akadémiát?",
+    "answer": "SZÉCHENYI ISTVÁN",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik hegység választja el Európát Ázsiától?",
+    "answer": "URÁL",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik csomót használjuk arra, hogy egy kötelet egy fához vagy oszlophoz rögzítsünk?",
+    "answer": "SZORÍTÓNYOLCAS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki volt a magyar labdarúgó Aranycsapat legendás csapatkapitánya?",
+    "answer": "PUSKÁS FERENC",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik ásvány a legkeményebb természetes anyag a Földön?",
+    "answer": "GYÉMÁNT",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Melyik magyar feltaláló nevéhez fűződik a C-vitamin kutatása és a Nobel-díj?",
+    "answer": "SZENT GYÖRGYI ALBERT",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik madár rakja a tojásait más madarak fészkébe?",
+    "answer": "KAKUKK",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a kislányt, aki piros sapkában visz kosarat a nagymamájának?",
+    "answer": "PIROSKA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik kis tüskés állat gömbölyödik gombóccá, ha megijed?",
+    "answer": "SÜN",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen állat Vuk a híres magyar rajzfilmben?",
+    "answer": "RÓKA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik hosszú lábú, piros csőrű madár fészkel a kéményeken?",
+    "answer": "FEHÉR GÓLYA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a kutyát, aki a Mancs Őrjárat tűzoltója?",
+    "answer": "MARSHALL",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Milyen állat a cserkészek híres farkaskölyök történetének főhőse?",
+    "answer": "FARKAS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta A Pál utcai fiúk című ifjúsági regényt?",
+    "answer": "MOLNÁR FERENC",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik bolygót hívják vörös bolygónak a felszínén lévő vas-oxid miatt?",
+    "answer": "MARS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a cserkészek nemzetközi világtalálkozóját?",
+    "answer": "JAMBOREE",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik a világ legmagasabb hegysége?",
+    "answer": "HIMALÁJA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik sportágban használnak szablyát, tőrt és párbajtőrt?",
+    "answer": "VÍVÁS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik kémiai elem vegyjele a vas?",
+    "answer": "FE",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik bolygónak van a leglátványosabb gyűrűrendszere a Naprendszerben?",
+    "answer": "SZATURNUSZ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve az emberi test leghosszabb csontjának?",
+    "answer": "COMBCSONT",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik óceán a legnagyobb a Földön?",
+    "answer": "CSENDES ÓCEÁN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve annak a csomónak, amelyik nem csúszik meg és életmentésre is használják?",
+    "answer": "MENTŐCSOMÓ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki festette a híres Mona Lisa című képet?",
+    "answer": "LEONARDO DA VINCI",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik magyar tájegység szimbóluma a Kilenclyukú híd és a gémeskút?",
+    "answer": "HORTOBÁGY",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik sportágban lett többszörös olimpiai bajnok Hosszú Katinka?",
+    "answer": "ÚSZÁS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik sav található meg a gyomornedvben és segíti az emésztést?",
+    "answer": "SÓSAV",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki vezette a magyar seregeket a világosi fegyverletételig tábornokként?",
+    "answer": "GÖRGEI ARTÚR",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik tudós fedezte fel a gravitáció törvényét a legenda szerint egy alma segítségével?",
+    "answer": "NEWTON",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik városban koronázták meg a magyar királyokat a középkorban?",
+    "answer": "SZÉKESFEHÉRVÁR",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik bolygó a legnagyobb a Naprendszerben?",
+    "answer": "JUPITER",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik irányba néz a moha a fák törzsén Magyarországon a legtöbb esetben?",
+    "answer": "ÉSZAK",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki írta a Toldi című elbeszélő költeményt?",
+    "answer": "ARANY JÁNOS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Hogy hívják a DNS építőköveit?",
+    "answer": "NUKLEOTIDOK",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik rágcsáló gyűjt makkot és diót télire, és ugrál ügyesen a fák ágain?",
+    "answer": "MÓKUS",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mesében szerepel egy hosszú hajú hercegnő, aki egy toronyban él?",
+    "answer": "ARANYHAJ",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik rovar gyűjti a virágok nektárját, és készít finom mézet belőle?",
+    "answer": "HÁZIMÉH",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Mi a neve annak a kisfiúnak, akinek megnő az orra, ha hazudik?",
+    "answer": "PINOKKIÓ",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik évszakban hullanak le a fák levelei?",
+    "answer": "ŐSZ",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen állat Micimackó legjobb barátja, aki nagyon félénk és rózsaszín?",
+    "answer": "MALACKA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Melyik kézzel fognak kezet egymással a cserkészek?",
+    "answer": "BAL",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik magyar királyt nevezték igazságosnak?",
+    "answer": "MÁTYÁS KIRÁLY",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve Ausztrália fővárosának?",
+    "answer": "CANBERRA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik országból származik a judo küzdősport?",
+    "answer": "JAPÁN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve annak a halmazállapot-változásnak, amikor a gázból folyadék lesz?",
+    "answer": "LECSAPÓDÁS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen színű a nagycserkészek nyakkendője Magyarországon?",
+    "answer": "ZÖLD",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta a magyar Himnusz szövegét?",
+    "answer": "KÖLCSEY FERENC",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik ország zászlajában van egy piros juharlevél?",
+    "answer": "KANADA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen színű a vezetőképzőt végzett cserkésztisztek nyakkendője?",
+    "answer": "BARNA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik vitamin termelődik a bőrünkben a napfény hatására?",
+    "answer": "D VITAMIN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik ókori birodalom fővárosa volt Róma?",
+    "answer": "RÓMAI BIRODALOM",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta a Romeo és Júlia című drámát?",
+    "answer": "SHAKESPEARE",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik tenger mossa Horvátország partjait?",
+    "answer": "ADRIAI TENGER",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik sportágban használnak ütőt és sárga, szőrös labdát?",
+    "answer": "TENISZ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik földrész a leghidegebb és legdélebbi kontinens?",
+    "answer": "ANTARKTISZ",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Mi az elektromos áramerősség mértékegysége?",
+    "answer": "AMPER",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik országban találhatók a híres gízai piramisok?",
+    "answer": "EGYIPTOM",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Mi a cserkészek világszervezetének angol rövidítése?",
+    "answer": "WOSM",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik magyar feltaláló alkotta meg a bűvös kockát?",
+    "answer": "RUBIK ERNŐ",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik kémiai elem nélkülözhetetlen a légzéshez és az égéshez?",
+    "answer": "OXIGÉN",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik városban nyert utoljára olimpiai aranyérmet a magyar férfi vízilabda-válogatott?",
+    "answer": "PEKING",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Mi a neve annak a sejtalkotónak, amelyik a sejt energiatermeléséért felelős?",
+    "answer": "MITOKONDRIUM",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik évszak következik a tél után?",
+    "answer": "TAVASZ",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják Süsü, a sárkány legjobb emberbarátját?",
+    "answer": "KIRÁLYFI",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik kézzel tisztelgünk cserkészként?",
+    "answer": "JOBB",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mesében élnek apró kék lények gombaházakban?",
+    "answer": "HUPIKÉK TÖRPIKÉK",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen színű lapot mutat fel a focibíró, ha valakit végleg kiállít?",
+    "answer": "PIROS",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen állat Balu a Dzsungel könyvében?",
+    "answer": "MEDVE",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Mi tartja össze elöl a cserkésznyakkendőt?",
+    "answer": "NYAKKENDŐGYŰRŰ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik magyar cserkészvezető írt híres könyveket a cserkészéletről és a természetjárásról?",
+    "answer": "SÍK SÁNDOR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik hazánk és egyben Közép-Európa legnagyobb tava?",
+    "answer": "BALATON",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik szervünk szűri ki a salakanyagokat a vérből és termeli a vizeletet?",
+    "answer": "VESE",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki volt az egri vár kapitánya az ostrom idején?",
+    "answer": "DOBÓ ISTVÁN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik hegységünkben található Magyarország legmagasabb pontja?",
+    "answer": "MÁTRA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik sportágban nyerte meg Magyarország első téli olimpiai aranyérmét?",
+    "answer": "RÖVIDPÁLYÁS GYORSKORCSOLYA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Mi a cserkészek hivatalos jelmondata?",
+    "answer": "LÉGY RÉSÉN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta a Légy jó mindhalálig című regényt?",
+    "answer": "MÓRICZ ZSIGMOND",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve annak a műszernek, amivel a légnyomást mérjük?",
+    "answer": "BAROMÉTER",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve annak a tűzrakási módnak, amikor a hasábokat négyzet alakban rakjuk egymásra?",
+    "answer": "MÁGLYA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik görög isten volt a főisten az ókori mitológiában?",
+    "answer": "ZEUSZ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik országban található az Eiffel-torony?",
+    "answer": "FRANCIAORSZÁG",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik madárfaj képes egyedülálló módon hátrafelé is repülni?",
+    "answer": "KOLIBRI",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Milyen madár a turul a magyar eredetmondákban?",
+    "answer": "SÓLYOM",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki írta az Antigoné című ókori görög drámát?",
+    "answer": "SZOPHOKLÉSZ",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik növény levelével tilos tüzet gyújtani vagy nyársat faragni, mert mérgező?",
+    "answer": "BODZA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki volt a Forma-egy történetében az első magyar pontszerző?",
+    "answer": "BAUMGARTNER ZSOLT",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik magyar folyó torkollik a Tiszába Szegednél?",
+    "answer": "MAROS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Mi a hang terjedési sebességénél gyorsabb repülés jelensége?",
+    "answer": "HANGROBBANÁS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki volt az első magyar miniszterelnök a szabadságharc idején?",
+    "answer": "BATTHYÁNY LAJOS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Melyik magyar úszó nyerte az első magyar olimpiai aranyérmet?",
+    "answer": "HAJÓS ALFRÉD",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik a legnagyobb szárazföldi emlősállat a Földön?",
+    "answer": "ELEFÁNT",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mesében van egy varázslámpa, amiből dzsinn bújik elő?",
+    "answer": "ALADDIN",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik állat szerepel a cserkészliliom közepén Magyarországon?",
+    "answer": "TURUL",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a kis vakondot a híres cseh rajzfilmben?",
+    "answer": "KISVAKOND",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen színű lesz a vízfesték, ha a pirosat és a sárgát összekevered?",
+    "answer": "NARANCSSÁRGA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik sportban használnak tollaslabdát?",
+    "answer": "TOLLASLABDA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Milyen építményben alszanak a cserkészek a nyári táborban?",
+    "answer": "SÁTOR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik európai ország fővárosa Madrid?",
+    "answer": "SPANYOLORSZÁG",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik országból származik a cserkészmozgalom alapítója, Baden-Powell?",
+    "answer": "ANGLIA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik a Föld legnagyobb területű országa?",
+    "answer": "OROSZORSZÁG",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta a Tüskevár című ifjúsági regényt?",
+    "answer": "FEKETE ISTVÁN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik ország nemzeti jelképe a kenguru és a koala?",
+    "answer": "AUSZTRÁLIA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik égtáj felé nyugszik le a Nap az esti órákban?",
+    "answer": "NYUGAT",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik ország fővárosa Tokió?",
+    "answer": "JAPÁN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik csillagkép legfényesebb csillaga a Sarkcsillag?",
+    "answer": "KIS MEDVE",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik égtáj felé mutat az iránytű, ha pontosan ellentétes irányba nézünk északkal?",
+    "answer": "DÉL",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen színnel jelölik a domborzati térképeken az alföldeket és síkságokat?",
+    "answer": "ZÖLD",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a cserkészek legkisebb, nyolc-tíz fős közösségének a neve?",
+    "answer": "ŐRS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a konyhasó kémiai neve?",
+    "answer": "NÁTRIUM KLORID",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki volt Szent István király felesége?",
+    "answer": "BAJOR GIZELLA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik kémiai elem vegyjele a nátrium?",
+    "answer": "NA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik kontinensen található az Atacama-sivatag?",
+    "answer": "DÉL AMERIKA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik kémiai elem vegyjele az ezüst?",
+    "answer": "AG",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik országban található Baden-Powell sírja?",
+    "answer": "KENYA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki írta a Szózat című nemzeti énekünk szövegét?",
+    "answer": "VÖRÖSMARTY MIHÁLY",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik szoros választja el Európát Afrikától?",
+    "answer": "GIBRALTÁRI SZOROS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik évszázadban adta ki II. András király az Aranybullát?",
+    "answer": "TIZENHARMADIK",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Mi a neve a cserkészek világközpontjának Londonban?",
+    "answer": "BADEN POWELL HOUSE",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen színű a pitypang, más néven gyermekláncfű virága tavasszal?",
+    "answer": "SÁRGA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mesében alszik száz évig egy királylány egy szúrás miatt?",
+    "answer": "CSIPKERÓZSIKA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen állat a kiscserkészek jelképe a Dzsungel könyve alapján?",
+    "answer": "FARKAS",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják Csipkerózsika megmentőjét?",
+    "answer": "HERCEG",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik tavaszi virág bújik ki elsőként a hó alól?",
+    "answer": "HÓVIRÁG",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mesében találkozik Aliz a Fehér Nyúllal és a Kalapossal?",
+    "answer": "ALIZ CSODAORSZÁGBAN",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Hogy hívják a cserkészőrsöt vezető fiatalt?",
+    "answer": "ŐRSVEZETŐ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik szervünk pumpálja a vért az egész testünkben?",
+    "answer": "SZÍV",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik városban található a Magyar Cserkészszövetség országos központja?",
+    "answer": "BUDAPEST",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik magyar úszónő nyert három olimpiai aranyérmet Rióban?",
+    "answer": "HOSSZÚ KATINKA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik folyó szeli át Londont?",
+    "answer": "TEMZE",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen mértékegységben mérjük az elektromos feszültséget?",
+    "answer": "VOLT",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik folyó partján fekszik Bécs?",
+    "answer": "DUNA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Mi a neve Nemecsek keresztnevének A Pál utcai fiúkban?",
+    "answer": "ERNŐ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta a Nemzeti dalt?",
+    "answer": "PETŐFI SÁNDOR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik kontinensen található az Amazonas esőerdő?",
+    "answer": "DÉL AMERIKA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik gázt lélegezzük ki nagyobb mennyiségben, mint amennyit belélegzünk?",
+    "answer": "SZÉN DIOXID",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen jelekből áll a morzeábécé?",
+    "answer": "PONT ÉS VONÁS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki komponálta az Örömódát?",
+    "answer": "BEETHOVEN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik csillagkép hét fényes csillaga alkotja a szekér alakzatot?",
+    "answer": "NAGY GÖNCÖL",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik városban őrzik az eredeti Mona Lisa festményt?",
+    "answer": "PÁRIZS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik zöld színanyag teszi lehetővé a növények fotoszintézisét?",
+    "answer": "KLOROFILL",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki volt a szabadságharc lengyel származású legendás tábornoka?",
+    "answer": "BEM JÓZSEF",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik hegységben található a Mont Blanc?",
+    "answer": "ALPOK",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik cserkészcsomóval kötünk össze két különböző vastagságú kötelet?",
+    "answer": "TAKÁCSCSOMÓ",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik portugál hajós expedíciója kerülte meg először a Földet?",
+    "answer": "MAGELLÁN",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik ásványból készül a ceruza bele?",
+    "answer": "GRAFIT",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Ki fedezte fel a röntgensugárzást?",
+    "answer": "RÖNTGEN",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik éjszakai madár tudja majdnem körbefordítani a fejét és huhog?",
+    "answer": "BAGOLY",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mesében fújja el a farkas a kismalacok házát?",
+    "answer": "A HÁROM KISMALAC",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik fekete-fehér csíkos lóféle él Afrikában?",
+    "answer": "ZEBRA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják Vuk nagybátyját a rajzfilmben?",
+    "answer": "KARAK",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik madár utánozza ügyesen az emberi beszédet?",
+    "answer": "PAPAGÁJ",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a két macskát, akikkel Frakk együtt él?",
+    "answer": "LUKRÉCIA ÉS SZERÉNKE",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Melyik bolygón élünk mi, emberek?",
+    "answer": "FÖLD",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta a Kincskereső kisködmön című regényt?",
+    "answer": "MÓRA FERENC",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik bolygó van a legközelebb a Naphoz?",
+    "answer": "MERKÚR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a cserkészek többnapos, sátorozós nyári rendezvényét?",
+    "answer": "TÁBOR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik hegységünkben található a Badacsony?",
+    "answer": "BALATON FELVIDÉK",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik sportágban játszanak jégen ütővel és koronggal?",
+    "answer": "JÉGKORONG",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik kémiai elem vegyjele a réz?",
+    "answer": "CU",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik bolygó a Föld legközelebbi égi szomszédja?",
+    "answer": "VÉNUSZ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik testrészünkhöz tartozik a felkarcsont és a singcsont?",
+    "answer": "KAR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik óceán választja el Európát Amerikától?",
+    "answer": "ATLANTI ÓCEÁN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik csomót használjuk a cipőfűző megkötésére?",
+    "answer": "MASNI",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik holland festőművész festette a Csillagos éj című képet?",
+    "answer": "VAN GOGH",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik városunk híres a gyógyvizéről és a Nagyerdőről?",
+    "answer": "DEBRECEN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik sportágban lett olimpiai bajnok Darnyi Tamás?",
+    "answer": "ÚSZÁS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik fémből készül az alufólia?",
+    "answer": "ALUMÍNIUM",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik várban született Mátyás király?",
+    "answer": "KOLOZSVÁR",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik magyar fizikus alkotta meg a róla elnevezett ingát?",
+    "answer": "EÖTVÖS LORÁND",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik városban található a híres Colosseum?",
+    "answer": "RÓMA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik csillag a Naprendszerünk középpontja?",
+    "answer": "NAP",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik égtáj felé mutat a templomok oltára a hagyományos tájolás szerint?",
+    "answer": "KELET",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki írta a Családi kör című verset?",
+    "answer": "ARANY JÁNOS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Melyik vércsoportot nevezik általános donornak?",
+    "answer": "NULLÁS",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik állat épít gátat a folyókra ágakból és sárból?",
+    "answer": "HÓD",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen gyümölccsel mérgezte meg a gonosz királynő Hófehérkét?",
+    "answer": "ALMA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik színes szárnyú rovar fejlődik ki a hernyóból?",
+    "answer": "PILLANGÓ",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik mesehős repül el Pán Péterrel Sohaországba?",
+    "answer": "WENDY",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik évszakban van karácsony?",
+    "answer": "TÉL",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen állat Bagira a Dzsungel könyvében?",
+    "answer": "PÁRDUC",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Melyik testrészünkhöz emeljük a kezünket cserkésztisztelgéskor?",
+    "answer": "HOMLOK",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik magyar királyunk alapította a pannonhalmi bencés apátságot?",
+    "answer": "GÉZA FEJEDELEM",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve Kanada fővárosának?",
+    "answer": "OTTAWA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik ázsiai országból származik a taekwondo küzdősport?",
+    "answer": "DÉL KOREA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve annak a folyamatnak, amikor a szilárd jégből folyékony víz lesz?",
+    "answer": "OLVADÁS",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen színű a cserkészing Magyarországon?",
+    "answer": "DRAPP",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik településen született Kölcsey Ferenc?",
+    "answer": "SZŐDEMETER",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik ország rendezte meg az első újkori olimpiát?",
+    "answer": "GÖRÖGORSZÁG",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen színű a cserkészliliom a nemzetközi cserkészszövetség zászlaján?",
+    "answer": "FEHÉR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik vitamin található nagy mennyiségben a citromban és a paprikában?",
+    "answer": "C VITAMIN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik ókori város pusztult el a Vezúv kitörésekor?",
+    "answer": "POMPEJI",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki írta a Hamlet című drámát?",
+    "answer": "SHAKESPEARE",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik tenger mossa Görögország déli partjait?",
+    "answer": "FÖLDKÖZI TENGER",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik sportágban ütik át a labdát egy magas háló fölött kézzel?",
+    "answer": "RÖPLABDA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Melyik kontinensen található a Kilimandzsáró?",
+    "answer": "AFRIKA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Mi az elektromos ellenállás mértékegysége?",
+    "answer": "OHM",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik kontinensen található Egyiptom nagy része?",
+    "answer": "AFRIKA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Mi a cserkészlányok világszervezetének angol rövidítése?",
+    "answer": "WAGGGS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik magyar feltaláló nevéhez fűződik a gyufa továbbfejlesztése, a zajtalan gyufa?",
+    "answer": "IRINYI JÁNOS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik kémiai elem vegyjele a hidrogén?",
+    "answer": "HÁ",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik országban rendezték a legutóbbi nyári olimpiai játékokat Európában?",
+    "answer": "FRANCIAORSZÁG",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Mi a neve a vörösvértestekben található, oxigént szállító fehérjének?",
+    "answer": "HEMOGLOBIN",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik évszak következik a nyár után?",
+    "answer": "ŐSZ",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Hogy hívják Hamupipőke gonosz mostohájának két lányát összefoglaló néven?",
+    "answer": "MOSTOHANŐVÉREK",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen hangszer kíséri leggyakrabban a cserkészdalokat a tábortűznél?",
+    "answer": "GITÁR",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen tárgy Pom Pom, aki bármivé át tud változni?",
+    "answer": "PARÓKA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen színű lapot mutat fel a focibíró figyelmeztetésként?",
+    "answer": "SÁRGA",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen állat Mekk Elek az ezermester?",
+    "answer": "KECSKE",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Hogy hívják a cserkészek esti, tűz melletti közös éneklős programját?",
+    "answer": "TÁBORTŰZ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik magyar cserkészvezető és költő írta a cserkészek számos tábori énekét?",
+    "answer": "SÍK SÁNDOR",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik folyó szeli ketté Budapestet?",
+    "answer": "DUNA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik szervünk felelős a légzésért és az oxigén felvételéért?",
+    "answer": "TÜDŐ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Hogy hívják az Egri csillagok főhősét, aki felnőttként az egri vár hadnagya lett?",
+    "answer": "BORNEMISSZA GERGELY",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Mi a neve a legmagasabb hegycsúcsnak Magyarországon?",
+    "answer": "KÉKESTETŐ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik testvérpár vezette győzelemre az első magyar téli olimpiai aranyérmes váltót?",
+    "answer": "LIU TESTVÉREK",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Mi a neve a cserkészek egyik legrégebbi ügyességi számháborújának?",
+    "answer": "SZÁMHÁBORÚ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Hogy hívják a Légy jó mindhalálig főszereplő kisfiúját?",
+    "answer": "NYILAS MISI",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen műszerrel mérjük a levegő hőmérsékletét?",
+    "answer": "HŐMÉRŐ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Milyen tűzrakási módot használunk, ha a hasábokat gúla alakban támasztjuk egymásnak?",
+    "answer": "GÚLATŰZ",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Ki volt a tenger istene a görög mitológiában?",
+    "answer": "POSZEIDÓN",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik európai fővárosban található a Big Ben harangtorony?",
+    "answer": "LONDON",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": false,
+    "text": "Melyik a világ legnagyobb jelenleg is élő emlősállata?",
+    "answer": "KÉK BÁLNA",
+    "hints": ""
+  },
+  {
+    "category": "cserkesz",
+    "bonus": true,
+    "text": "Milyen virág formájú a cserkészjelvény?",
+    "answer": "LILIOM",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Ki írta a Bánk bán című magyar drámát?",
+    "answer": "KATONA JÓZSEF",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik mérgező növénynek van fényes fekete, bogyós termése az erdőben?",
+    "answer": "NADRAGULYA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik sportágban nyerte meg Magyarország első olimpiai bajnoki címét vívásban?",
+    "answer": "KARDVÍVÁS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Melyik magyar folyó ömlik a Dunába Győrnél?",
+    "answer": "RÁBA",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Milyen színű lesz a lakmuszpapír savas kémhatású oldatban?",
+    "answer": "PIROS",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": false,
+    "text": "Kit nevezett Kossuth Lajos a legnagyobb magyarnak?",
+    "answer": "SZÉCHENYI ISTVÁN",
+    "hints": ""
+  },
+  {
+    "category": "kosza",
+    "bonus": true,
+    "text": "Melyik magyar városban született Szent Márton?",
+    "answer": "SZOMBATHELY",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Melyik a legmagasabb szárazföldi állat a Földön?",
+    "answer": "ZSIRÁF",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen állat Mirr-Murr a mesében?",
+    "answer": "KANDÚR",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen kerek kis műszer segít megtalálni az északi irányt az erdőben?",
+    "answer": "IRÁNYTŰ",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Mi a neve a csokoládét kedvelő, kissé duci madárnak Pom Pom meséiben?",
+    "answer": "GOMBÓC ARTÚR",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen színű lesz a vízfesték, ha a feketét és a fehéret összekevered?",
+    "answer": "SZÜRKE",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": false,
+    "text": "Milyen sportágban eveznek a versenyzők egy keskeny hajóban kétoldalú lapáttal?",
+    "answer": "KAJAKOZÁS",
+    "hints": ""
+  },
+  {
+    "category": "kiscserkesz",
+    "bonus": true,
+    "text": "Melyik ruhadarabot viselünk a nyakunkban a cserkészinghez?",
+    "answer": "NYAKKENDŐ",
+    "hints": ""
+  }
+]

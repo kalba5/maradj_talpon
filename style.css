@@ -11,9 +11,11 @@
 
   /* Kivetítő témák */
   --theme-kiscserkesz-bg: radial-gradient(circle at 50% 35%, #163a5f 0%, #091726 100%);
-  --theme-kiscserkesz-accent: #4ea8de;
+  --theme-kiscserkesz-accent: #0d45be;
   --theme-cserkesz-bg: radial-gradient(circle at 50% 35%, #1b4332 0%, #081c15 100%);
   --theme-cserkesz-accent: #52b788;
+  --theme-kosza-bg: radial-gradient(circle at 50% 35%, #1d5b79 0%, #0b2433 100%);
+  --theme-kosza-accent: #57c1ff;
 }
 
 * {
@@ -90,6 +92,11 @@ body.projector-mode.theme-kiscserkesz {
 body.projector-mode.theme-cserkesz {
   background: var(--theme-cserkesz-bg);
   --active-accent: var(--theme-cserkesz-accent);
+}
+
+body.projector-mode.theme-kosza {
+  background: var(--theme-kosza-bg);
+  --active-accent: var(--theme-kosza-accent);
 }
 
 .proj-header {
@@ -386,7 +393,7 @@ button.btn-large {
 
 .tag-kiscserkesz {
   background: rgba(78, 168, 222, 0.2);
-  color: #4ea8de;
+  color: #0d45be;
   border: 1px solid rgba(78, 168, 222, 0.4);
 }
 
@@ -394,6 +401,12 @@ button.btn-large {
   background: rgba(82, 183, 136, 0.2);
   color: #52b788;
   border: 1px solid rgba(82, 183, 136, 0.4);
+}
+
+.tag-kosza {
+  background: rgba(114, 239, 221, 0.2);
+  color: #57c1ff;
+  border: 1px solid rgba(114, 239, 221, 0.4);
 }
 
 .duel-status-bar {
