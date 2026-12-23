@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Maradj talpon! – Kivetítő</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="projector-mode theme-kiscserkesz">
+
+  <header class="proj-header">
+    <div id="projP1Card" class="player-card active">
+      <div id="projP1Name" class="player-name">1. Csapat</div>
+      <div id="projP1Dots" class="score-dots"></div>
+    </div>
+
+    <div id="projTimer" class="timer-box">20</div>
+
+    <div id="projP2Card" class="player-card" style="text-align: right; align-items: flex-end;">
+      <div id="projP2Name" class="player-name">2. Csapat</div>
+      <div id="projP2Dots" class="score-dots"></div>
+    </div>
+  </header>
+
+  <main id="projGameArea" class="proj-main">
+    <div id="projQuestion" class="question-banner">Maradj talpon!</div>
+    <div id="projBoard" class="board-container"></div>
+  </main>
+
+  <main id="projIdleArea" class="proj-main" style="display: none;">
+    <h1 style="font-size: 4.8rem; font-weight: 800; letter-spacing: 3px;">RF708 MARADJ TALPON!</h1>
+    <p id="projStandingsText" style="font-size: 1.6rem; color: rgba(255,255,255,0.75);"></p>
+  </main>
+
+  <footer class="proj-footer">
+    <span id="projCategoryLabel">Kiscserkész kategória</span>
+    <span id="projRoundLabel">1 / 5. kérdés</span>
+  </footer>
+
+  <script>
+    window.addEventListener('message', (event) => {
+      const data = event.data;
+      if (!data || data.type !== 'SYNC_STATE') return;
+
+      // Háttérszín váltás kategória alapján
+      document.body.classList.remove('theme-kiscserkesz', 'theme-cserkesz');
+      document.body.classList.add(data.category === 'cserkesz' ? 'theme-cserkesz' : 'theme-kiscserkesz');
+
+      // Várakozó képernyő vs. Párbaj
+      document.getElementById('projGameArea').style.display = data.isIdle ? 'none' : 'flex';
+      document.getElementById('projIdleArea').style.display = data.isIdle ? 'flex' : 'none';
+
+      if (data.isIdle && data.teams) {
+        const standings = data.teams.map(t => `${t.name}: ${t.score} pont`).join('   |   ');
+        document.getElementById('projStandingsText').textContent = standings;
+      }
+
+      // Csapatnevek és aktív fél
+      document.getElementById('projP1Name').textContent = data.p1.name;
+      document.getElementById('projP2Name').textContent = data.p2.name;
+      document.getElementById('projP1Card').classList.toggle('active', data.activeSide === 1);
+      document.getElementById('projP2Card').classList.toggle('active', data.activeSide === 2);
+
+      // Pontok
+      /*todo: 
+      const totalDots = Math.max(5, data.p1.asked, data.p2.asked);
+      renderDots('projP1Dots', data.p1.score, totalDots);
+      renderDots('projP2Dots', data.p2.score, totalDots);*/
+
+      // Pontok (zöld = jó, piros = rossz)
+      const totalDots = Math.max(5, data.p1.asked, data.p2.asked);
+      renderDots('projP1Dots', data.p1.history || [], totalDots);
+      renderDots('projP2Dots', data.p2.history || [], totalDots);
+
+      // Időzítő
+      const timerEl = document.getElementById('projTimer');
+      timerEl.textContent = data.timeLeft;
+      timerEl.classList.toggle('danger', data.timeLeft <= 5 && data.timeLeft > 0);
+
+      // Kérdés és kockák
+      document.getElementById('projQuestion').textContent = data.question.text;
+      renderBoard('projBoard', data.question.answer, data.hintIndices, data.isFullyRevealed);
+
+      // Lábléc
+      document.getElementById('projCategoryLabel').textContent =
+        data.category === 'cserkesz' ? 'Cserkész kategória' : 'Kiscserkész kategória';
+
+      const isSuddenDeath = data.p1.asked >= 5 && data.p2.asked >= 5;
+      const currentQNum = (data.activeSide === 1 ? data.p1.asked : data.p2.asked) + (data.isEvaluated ? 0 : 1);
+      document.getElementById('projRoundLabel').textContent = isSuddenDeath
+        ? 'Villámkérdés'
+        : `${Math.min(5, currentQNum)} / 5. kérdés`;
+    });
+
+    /*function renderDots(containerId, score, total) {
+      const el = document.getElementById(containerId);
+      el.innerHTML = '';
+      for (let i = 0; i < total; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'dot' + (i < score ? ' won' : '');
+        el.appendChild(dot);
+      }
+    }*/
+
+    function renderDots(containerId, history, total) {
+      const el = document.getElementById(containerId);
+      el.innerHTML = '';
+      for (let i = 0; i < total; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'dot';
+        if (history[i] === true) {
+          dot.classList.add('won');
+        } else if (history[i] === false) {
+          dot.classList.add('lost');
+        }
+        el.appendChild(dot);
+      }
+    }
+
+    function renderBoard(containerId, answer, hintIndices, isFullyRevealed) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = '';
+      if (!answer) return;
+
+      const words = answer.split(' ');
+      let globalIdx = 0;
+
+      words.forEach((word) => {
+        const wordDiv = document.createElement('div');
+        wordDiv.className = 'word-group';
+
+        for (let i = 0; i < word.length; i++) {
+          const char = word[i];
+          const box = document.createElement('div');
+          box.className = 'char-box';
+
+          const isPunctuation = /[-–.,!?]/.test(char);
+          const isHint = hintIndices.includes(globalIdx);
+
+          if (isFullyRevealed || isHint || isPunctuation) {
+            box.textContent = char;
+            if (isFullyRevealed) box.classList.add('revealed');
+            else if (isHint) box.classList.add('hint');
+          } else {
+            box.textContent = '';
+          }
+
+          wordDiv.appendChild(box);
+          globalIdx++;
+        }
+
+        container.appendChild(wordDiv);
+        globalIdx++;
+      });
+    }
+  </script>
+</body>
+</html>
